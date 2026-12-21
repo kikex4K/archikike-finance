@@ -6,6 +6,12 @@ Funciona en la computadora y en el celular (se instala como app). Sin dependenci
 
 > 🇬🇧 English version below.
 
+![Resumen del mes con pagos que entraron solos desde Stripe, Mercado Pago y Wompi](docs/capturas/finanzas-inicio.png)
+
+<p align="center"><img src="docs/capturas/finanzas-movil.png" alt="Versión para celular" width="280"></p>
+
+<sub>Capturas con datos de demostración.</sub>
+
 - 💰 **Pagos automáticos**: cada proyecto tiene su clave; cuando una pasarela confirma un pago, aparece en el dashboard al instante.
 - 🔌 **Plantillas de pasarelas** en [`pasarelas/`](pasarelas/): Wompi, Stripe y Mercado Pago, con verificación de firma, cola y reintentos.
 - 🌎 **Varias monedas**: cada movimiento se convierte con la tasa del día en que ocurrió (COP con la TRM oficial de Colombia; el resto con tasa de mercado).
