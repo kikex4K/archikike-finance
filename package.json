@@ -1,0 +1,17 @@
+{
+  "name": "archikike-finance",
+  "version": "1.0.0",
+  "description": "Dashboard de finanzas personales o de negocio que recibe solo los pagos de tus proyectos y pasarelas (Wompi, Stripe, Mercado Pago…).",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "usuario": "node --disable-warning=ExperimentalWarning scripts/usuario.js",
+    "proyecto": "node --disable-warning=ExperimentalWarning scripts/proyecto.js",
+    "tunel": "cloudflared tunnel --url http://localhost:4300",
+    "test": "node --disable-warning=ExperimentalWarning --test test/"
+  },
+  "license": "MIT"
+}
